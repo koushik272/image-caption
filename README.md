@@ -1,3 +1,9 @@
+![AI Image Caption Generator project banner](./readme-banner.svg)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5B21B6?style=for-the-badge) ![CNN](https://img.shields.io/badge/CNN-4F46E5?style=for-the-badge)
+
+[![Explore Demo](https://img.shields.io/badge/Explore%20Demo-5B21B6?style=for-the-badge)](https://koushik-project-lab.restedbrink4.chatgpt.site/caption)
+
 # AI Image Caption Generator
 
 > An exploration of computer vision and natural-language image descriptions.
